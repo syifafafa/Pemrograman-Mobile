@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "347144201583",
+    "firebase_url": "https://comadatabase-default-rtdb.firebaseio.com",
+    "project_id": "comadatabase",
+    "storage_bucket": "comadatabase.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:347144201583:android:214088c4797bb988eeb49a",
+        "android_client_info": {
+          "package_name": "com.example.tugas_minggu2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "347144201583-q95j8bbegofc4c4987qnlutpppvsqec0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqTJNrLnhH0otWZXvYB9bXD-Jgm46K96o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "347144201583-q95j8bbegofc4c4987qnlutpppvsqec0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
